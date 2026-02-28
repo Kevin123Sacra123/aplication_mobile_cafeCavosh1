@@ -10,5 +10,17 @@
     <string name="vamos_login">Vamos, inicia sesión</string>
     <string name="passwordd">Contraseña</string>
     <string name="olvidastes_passwordd">¿ Olvidastes contraseña ?</string>
+    <string name="content_description">contentDescription</string>
+    <string name="registrate">Registrate</string>
+    <string name="no_tienes_una_cuenta">¿No tienes una cuenta?</string>
+    <string name="inicia_sesion_con">Inicia sesión con</string>
+    <string name="vamos_ven_a_registrarte">Vamos,ven a registrarte</string>
+    <string name="nombres">Nombres</string>
+    <string name="repetir_passwordd">Repetir contraseña</string>
+    <string name="resgistrate_con">Resgistrate con</string>
+    <string name="tienes_una_cuenta">Tienes una cuenta</string>
+    <string name="codigo">Código</string>
+    <string name="validar_codigo_enviado">Validar código enviado</string>
+    <string name="cambiar">Cambiar</string>
 
 </resources>
