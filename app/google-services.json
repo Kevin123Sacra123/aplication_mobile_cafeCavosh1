@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "814538801005",
+    "project_id": "cafecavosh2026",
+    "storage_bucket": "cafecavosh2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814538801005:android:44fa31e292bcaf56aca464",
+        "android_client_info": {
+          "package_name": "es.oaemdl.apkcavoshcafe202610"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPe_tPVYXCnWTJtcdA1tCDwDnOIEpL2y4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
